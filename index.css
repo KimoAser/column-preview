@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 26rem;
+}
+h1 {
+    color: white;
+}
+p {
+    color: whitesmoke;
+}
+.sedan, .suv, .luxury {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    background-color: orange;
+    padding: 2.5rem;
+    gap: 1rem;
+    min-width: 0;
+}
+#suv-back {
+    background-color: #008E97;
+}
+#luxury-back {
+    background-color: #005f69;
+}
+.sedan button {
+    color: orange;
+}
+button {
+    background-color: white;
+    border-radius: 2rem;
+    padding: 1rem;
+    border: none;
+    font-weight: bolder;
+}
+@media only screen and (min-width: 37.5rem) {
+    body {
+        height: 100vh;
+    }
+    .container {
+        flex-direction: row;
+        width: 100%;
+         max-width: 50rem;
+    }
+    button {
+        margin-top: 4rem;
+    }
+}
